@@ -1,0 +1,12 @@
+pandas
+numpy
+streamlit
+plotly
+vaderSentiment
+transformers
+torch
+scikit-learn
+faker
+twilio
+python-dotenv
+flask
